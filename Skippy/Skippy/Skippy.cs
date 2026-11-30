@@ -26,6 +26,7 @@ namespace Plugins.a08381.Skippy
         [SuppressMessage("ReSharper", "AssignNullToNotNullAttribute")]
         public Skippy()
         {
+            Loc.Init(Interface);
             if (Interface.GetPluginConfig() is not Config configuration || configuration.Version == 0)
                 configuration = new Config { IsEnabled = true, Version = 1 };
 
@@ -52,13 +53,14 @@ namespace Plugins.a08381.Skippy
 
             CommandManager.AddHandler("/sc", new CommandInfo(OnCommand)
             {
-                HelpMessage = "/sc: Roll your sanity check dice."
+                HelpMessage = Loc.T("/sc: Roll your sanity check dice.")
             });
         }
 
         public void Dispose()
         {
             SetEnabled(false);
+            Loc.Dispose();
             GC.SuppressFinalize(this);
         }
 
@@ -98,8 +100,8 @@ namespace Plugins.a08381.Skippy
             _csp.GetBytes(rndSeries);
             int rnd = (int)Math.Abs(BitConverter.ToUInt32(rndSeries, 0) / _base * 50 + 1);
             ChatGui.Print(_config.IsEnabled
-                ? $"sancheck: 1d100={rnd + 50}, Failed"
-                : $"sancheck: 1d100={rnd}, Passed");
+                ? Loc.F("sancheck: 1d100={0}, Failed", rnd + 50)
+                : Loc.F("sancheck: 1d100={0}, Passed", rnd));
             _config.IsEnabled = !_config.IsEnabled;
             SetEnabled(_config.IsEnabled);
             Interface.SavePluginConfig(_config);

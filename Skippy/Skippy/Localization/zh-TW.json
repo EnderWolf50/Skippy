@@ -1,0 +1,5 @@
+{
+  "/sc: Roll your sanity check dice.": "/sc：擲出你的理智檢定骰子。",
+  "sancheck: 1d100={0}, Failed": "理智檢定：1d100={0}，失敗",
+  "sancheck: 1d100={0}, Passed": "理智檢定：1d100={0}，成功"
+}

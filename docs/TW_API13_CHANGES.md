@@ -11,6 +11,7 @@
 ## Changes
 
 - `Skippy/Skippy/Skippy.csproj`: the `Dalamud` reference resolves from `$(DalamudLibPath)`, which defaults to the vendored `..\Lib\Dalamud\`. Upstream hard-coded the vendored path, so a build ignored `DalamudLibPath` and could not compile against the Taiwan Dalamud. Without the property the build is unchanged.
+- Traditional Chinese (Taiwan) interface localization: added `Skippy/Skippy/Loc.cs`, embedded `Skippy/Skippy/Localization/zh-TW.json` (3 catalog entries) in `Skippy/Skippy/Skippy.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped `/sc` command help and chat roll output in `Skippy/Skippy/Skippy.cs` with `Loc.T`/`Loc.F` (active only when Dalamud's `UiLanguage == "tw"`, falling back to English otherwise). Hard-coded `description` and `punchline` in `Skippy/Skippy/Skippy.yaml`.
 
 ## Build and package
 
@@ -45,6 +46,7 @@ Pending in the Taiwan client:
 - The plugin loads and logs `Cutscene Offset Found.`
 - Cutscenes in Duty Roulette: Main Scenario are skipped while enabled.
 - `/sc` toggles the skip and prints the roll in chat; disabling restores normal cutscene playback.
+- With Dalamud language set to `tw`, check `/xlhelp` for `/sc` and run `/sc` to verify the command help and chat output display in Traditional Chinese; then switch Dalamud to English and verify `/sc` chat output reverts to English.
 
 ## Rebase policy
 

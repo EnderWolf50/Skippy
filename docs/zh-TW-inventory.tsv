@@ -1,0 +1,33 @@
+id	file	line	state	priority	en	terms	zh	note
+b9aa20bf8d	Skippy/Skippy/Properties/AssemblyInfo.cs	7	preserve	-	SkipCutscene			
+d1379801d9	Skippy/Skippy/Properties/AssemblyInfo.cs	8	preserve	-				
+5ed9bae62e	Skippy/Skippy/Properties/AssemblyInfo.cs	9	preserve	-				
+4e4e4b2e29	Skippy/Skippy/Properties/AssemblyInfo.cs	10	preserve	-				
+6b8bf29492	Skippy/Skippy/Properties/AssemblyInfo.cs	11	preserve	-	SkipCutscene			
+ce55c74e7e	Skippy/Skippy/Properties/AssemblyInfo.cs	12	preserve	-	Copyright ©  2021	!Copyright=版權#Addon:14111:0		
+f967af106f	Skippy/Skippy/Properties/AssemblyInfo.cs	13	preserve	-				
+efc019485a	Skippy/Skippy/Properties/AssemblyInfo.cs	14	preserve	-				
+766a0163a0	Skippy/Skippy/Properties/AssemblyInfo.cs	22	preserve	-	f8dc279f-8ea0-4b3b-aefb-93701c9f61f5			
+9f335afbc2	Skippy/Skippy/Properties/AssemblyInfo.cs	34	preserve	-	1.2.2.6			
+b60697029e	Skippy/Skippy/Properties/AssemblyInfo.cs	35	preserve	-	1.2.2.6			
+28ac141d8f	Skippy/Skippy/Skippy.cs	25	preserve	-	ReSharper			
+946440e700	Skippy/Skippy/Skippy.cs	25	preserve	-	PossibleNullReferenceException			
+f03f7cda4f	Skippy/Skippy/Skippy.cs	26	preserve	-	ReSharper			
+7643241179	Skippy/Skippy/Skippy.cs	26	preserve	-	AssignNullToNotNullAttribute			
+6ae5d812c1	Skippy/Skippy/Skippy.cs	41	log	-	Cutscene Offset Found.			
+0f3cc052c4	Skippy/Skippy/Skippy.cs	47	log	-	Cutscene Offset Not Found.			
+8829d37361	Skippy/Skippy/Skippy.cs	48	log	-	Plugin Disabling...			
+cb298a6ec6	Skippy/Skippy/Skippy.cs	54	preserve	-	/sc			
+82ba28e1a1	Skippy/Skippy/Skippy.cs	56	translate	P0	/sc: Roll your sanity check dice.		/sc：擲出你的理智檢定骰子。	
+78a210170a	Skippy/Skippy/Skippy.cs	67	preserve	-	Skippy			
+324c001881	Skippy/Skippy/Skippy.cs	98	preserve	-	/sc			
+3f4ff10cba	Skippy/Skippy/Skippy.cs	103	translate	P0	sancheck: 1d100={0}, Failed		理智檢定：1d100={0}，失敗	
+df7f917acf	Skippy/Skippy/Skippy.cs	104	translate	P0	sancheck: 1d100={0}, Passed		理智檢定：1d100={0}，成功	
+1b536b7b4b	Skippy/Skippy/Skippy.cs	121	preserve	-	75 ?? 48 8b 0d ?? ?? ?? ?? ba ?? 00 00 00 48 83 c1 10 e8 ?? ?? ?? ?? 83 78 ?? ?? 74			
+a7f8a26110	Skippy/Skippy/Skippy.cs	122	preserve	-	74 18 8B D7 48 8D 0D			
+6b72f8cc60	Skippy/Skippy/Skippy.cs	124	log	-	"Offset1: [""ffxiv_dx11.exe""+{0}]"			
+ca11973220	Skippy/Skippy/Skippy.cs	125	preserve	-	X			
+a34716d414	Skippy/Skippy/Skippy.cs	128	log	-	"Offset2: [""ffxiv_dx11.exe""+{0}]"			
+6c603f1950	Skippy/Skippy/Skippy.cs	129	preserve	-	X			
+2042f0d887	Skippy/Skippy/Skippy.yaml	3	hardcoded	P0	SkipCutscene was taking too long to update, so here we are		SkipCutscene 更新太久了，所以就有了這個	
+0c4dbc8cbf	Skippy/Skippy/Skippy.yaml	5	hardcoded	P0	Help you skip cutscene from Duty Roulette: Main Scenario.	Duty Roulette: Main Scenario=隨機任務：主線任務#ContentRoulette:3:0	幫你跳過隨機任務：主線任務中的過場動畫。	
