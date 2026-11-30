@@ -30,4 +30,4 @@ ca11973220	Skippy/Skippy/Skippy.cs	125	preserve	-	X
 a34716d414	Skippy/Skippy/Skippy.cs	128	log	-	"Offset2: [""ffxiv_dx11.exe""+{0}]"			
 6c603f1950	Skippy/Skippy/Skippy.cs	129	preserve	-	X			
 2042f0d887	Skippy/Skippy/Skippy.yaml	3	hardcoded	P0	SkipCutscene was taking too long to update, so here we are		SkipCutscene 更新太久了，所以就有了這個	
-0c4dbc8cbf	Skippy/Skippy/Skippy.yaml	5	hardcoded	P0	Help you skip cutscene from Duty Roulette: Main Scenario.	Duty Roulette: Main Scenario=隨機任務：主線任務#ContentRoulette:3:0	幫你跳過隨機任務：主線任務中的過場動畫。	
+0c4dbc8cbf	Skippy/Skippy/Skippy.yaml	5	hardcoded	P0	Help you skip cutscene from Duty Roulette: Main Scenario.	Duty Roulette: Main Scenario=隨機任務：主線任務#ContentRoulette:3:0;cutscene=過場動畫#glossary	幫你跳過隨機任務：主線任務中的過場動畫。	
